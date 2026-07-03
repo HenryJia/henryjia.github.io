@@ -45,7 +45,7 @@ cv:
         start_date: 10.2021
         end_date: 10.2022
         highlights:
-          - Distinction
+           - Distinction
 
       - institution: University of Warwick
         location: Coventry, UK
@@ -54,7 +54,7 @@ cv:
         start_date: 10.2017
         end_date: 6.2020
         highlights:
-          - First Class Honours
+           - First Class Honours
 
     Experience:
       - company: University of Warwick
