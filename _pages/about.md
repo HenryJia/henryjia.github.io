@@ -58,7 +58,7 @@ I met David Holz. At the time, he was the CTO of Leap Motion. He decided to hire
 
 I think it was about a year before this, David left Ultraleap to start MidJourney. I ended up leaving about a year later to join him. We did some interesting things in that time. MidJourney was in its early stages, so I worked on the early diffusion models with U-Net based architectures and CLIP embeddings. We didn't have much infrastructure at the time, but I was unable to stick around to build it, as I wanted to start a PhD.
 
-#### December 2022 - September 2026
+#### December 2022 - Present
 
 I started my PhD at the University of Warwick. My motivation was mixed one. I'd spent a lot of time doing just machine learning, and I felt like I was rabbitholing myself somewhat. ML was and remains what I'm good at, but I think I wanted more. I was also somewhat burned out by the 7 long years of working in industry. I know a PhD isn't exactly the usual prescribed treatment for burnout. But, I wasn't the kind of person who can just sit around doing nothing. I needed something interesting to work on, and I've long had the idea of shifting into computational medicine. So I wound up doing a PhD on predicting BBB permeability. The rest is history, and the start of my bio tells you all about that.
 
